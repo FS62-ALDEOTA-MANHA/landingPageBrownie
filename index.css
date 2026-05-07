@@ -24,7 +24,8 @@ h1 {
 }
 
 header {
-  background-color: #eeebe6;
+  background-color: #eeebe6e5;
+  backdrop-filter: blur(8px);  /*borrado do background*/ 
   padding: 20px 200px;
   display: flex;
   align-items: center;
@@ -32,6 +33,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 99;
+  border: 1px solid #4a342829;
 }
 
 .img-logo {
@@ -62,6 +64,10 @@ header {
 
 .btn-header > i {
   background-color: #4a3428;
+}
+
+main {
+    background-color: #fff9f0;
 }
 
 .section-banner {
@@ -128,4 +134,30 @@ header {
   height: 500px;
   border-radius: 16px;
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.207);
+}
+
+.div-texto-sobre-nos {
+  width: 46%;
+}
+
+.titulo-sobre-nos, .section-produtos h1 {
+  font-size: 48px;
+  font-weight: 200;
+  margin-bottom: 20px;
+}
+
+.div-texto-sobre-nos p {
+  margin-bottom: 20px;
+  color: #6B5D52;
+}
+
+.div-gradient {
+  background-image: linear-gradient(to right, #D4AF37 ,#4A3428 );
+  height: 4px;
+  border-radius: 16px;
+  width: 100px;
+}
+
+.section-produtos {
+  text-align: center;
 }
