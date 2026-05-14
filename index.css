@@ -188,11 +188,37 @@ main {
 .div-card-produto img {
   height: 250px;
   object-fit: cover;
+  transition-duration: 0.5s;
 }
 
+.div-card-produto:hover img, .div-card-produto:hover .div-img-yellow{
+  transform: scale(1.1);
+}
+
+.div-img-yellow {
+  transition-duration: 0.5s;
+  position: absolute;
+  z-index: 1;
+  height: 250px;
+  width: 400px;
+}
+
+.div-card-produto:hover .div-img-yellow {
+  background-image: linear-gradient(to top, #d4af3743, #d4af3700); 
+  transition-duration: 0.5s;
+}
+
+
 .div-card-produto {
+  position: relative;
   border-radius: 16px;
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.207);
+  transition-duration: 0.5s;
+}
+
+.div-card-produto:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px -5px rgba(0, 0, 0, 0.457);
 }
 
 .div-card-desc {
