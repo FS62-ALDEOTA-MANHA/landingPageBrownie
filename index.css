@@ -137,7 +137,7 @@ main {
   width: 46%;
 }
 
-.titulo-sobre-nos, .section-produtos h1 {
+.titulo-sobre-nos, .section-produtos h1, section#avaliacoes h1 {
   font-size: 48px;
   font-weight: 200;
   margin-bottom: 20px;
@@ -249,4 +249,7 @@ main {
   color:#4A3428;
   cursor: pointer;
 }
-  
+
+section#avaliacoes {
+  text-align: center;
+}
