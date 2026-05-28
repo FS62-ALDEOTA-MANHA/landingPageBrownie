@@ -11,13 +11,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 </head>
 
 <body>
   <header>
+    <h1>Brownies Blss</h1>
     <img class="img-logo" src="https://tan-snort-70284350.figma.site/_assets/v11/daa5d3c42890427918d72c8e15e7328475a7be6e.png" alt="logo Digital Brownie">
-    <nav>
-      <ul class="ul-nav">
+    <nav class="nav-header">
+      <i id="btn" class="fa-solid fa-bars"></i>
+      <ul id="menu" class="ul-nav">
         <li><a href="#sobre-nos">About</a></li>
         <li><a href="#produtos">Products</a></li>
         <li><a href="#avaliacoes">Reviews</a></li>
@@ -129,7 +132,7 @@
       <h1>What Our Customers Say</h1>
       <p>Don't just take our word for it—hear from brownie lovers who've experienced Brownie Bliss.
       </p>
-      <div class="div-gradient "></div>
+      <div class="div-gradient"></div>
       <div class="div-cards-avaliacoes">
         <div class="div-card-avaliacoes">
           <img class="img-avaliacao" src="./assets/star.svg" alt="estrela">
@@ -171,6 +174,16 @@
     </section>
   </main>
   <footer id="footer"></footer>
+  <script>
+    const btn = document.getElementById("btn")
+    const menu = document.getElementById("menu")
+    console.log(btn)
+
+    //addEventListener - recebe 2 parâmetros, 1º - qual o evento, 2º - o que será exercutado
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("ativo")
+    })
+  </script>
 </body>
 
 </html>
